@@ -1,0 +1,6 @@
+streamlit>=1.36
+mysql-connector-python>=8.4
+pymongo>=4.8
+python-dotenv>=1.0
+pandas>=2.2
+plotly>=5.22
